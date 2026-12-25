@@ -1,0 +1,24 @@
+{
+ "username": "pradeepk-codebase",
+ "name": "PRADEEP",
+ "role": "Java Full Stack Developer",
+ "location": "Chennai, India",
+ "photo": "photo.jpg",
+ "photoCrop": null,
+ "about": [
+  {"message": "building something new", "date": "today"},
+  {"message": "learning Java Full Stack", "date": "this week"},
+  {"message": "shipped Student Result Manager", "date": "Jul 2026"},
+  {"message": "started B.E. Computer Science", "date": "2022"}
+ ],
+ "stack": ["Java","Spring Boot","Spring Data JPA","Hibernate","React","JavaScript","HTML","CSS","Tailwind CSS","MySQL","Maven","Git","GitHub","Postman","Vite"],
+ "projects": [
+  {"name":"result-manager","url":"https://github.com/pradeepk-codebase/result-manager","description":"Manage student marks with totals, averages and grades.","language":"Java","tags":["Spring Boot","React","MySQL"]},
+  {"name":"skycast-weather-app","url":"https://github.com/pradeepk-codebase/skycast-weather-app","description":"Live weather and a 5-day forecast for any city.","language":"JavaScript","tags":["HTML","CSS","API"]}
+ ],
+ "links": {"Instagram":"","GitHub":"https://github.com/pradeepk-codebase","LinkedIn":"https://linkedin.com/in/pradeep-k-1b99002a2","Email":"mailto:pradeepk.workspace@gmail.com"},
+ "colours": {
+  "light": {"card":"#FBF3EC","border":"#EAD3CC","text":"#1E0B0C","sub":"#7A5E5A","ramp":["#F1E2DD","#F7C6BF","#F08A80","#E1141A","#9A0B10"],"face":["#F7C6BF","#F4A89F","#F08A80","#E9504F","#E1141A","#9A0B10","#4A0508"]},
+  "dark": {"card":"#140A0B","border":"#2E1A1C","text":"#FBF3EC","sub":"#A98F8B","ramp":["#24100F","#5A0D12","#9A1218","#E1141A","#FF5A5E"],"face":["#3A0A0D","#5A0D12","#9A1218","#E1141A","#FF5A5E","#FF9A95","#FFE0DC"]}
+ }
+}
