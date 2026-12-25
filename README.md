@@ -9,11 +9,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Java, Spring Boot, Spring Data JPA, Hibernate, React, JavaScript, HTML, CSS, Tailwind CSS, MySQL, Maven, Git, GitHub, Postman, Vite"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. Commits 240, PRs 18, issues 7, stars 5, repos 12"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Languages: Java 45%, JavaScript 30%, CSS 18%, HTML 7%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits 8, PRs 0, issues 0, stars 0, repos 4"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 47%, CSS 31%, Java 15%, HTML 7%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. 1040 contributions, longest streak 11 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="12 contributions, longest streak 2 days"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
