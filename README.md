@@ -9,11 +9,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Java, Spring Boot, Spring Data JPA, Hibernate, React, JavaScript, HTML, CSS, Tailwind CSS, MySQL, Maven, Git, GitHub, Postman, Vite"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits 8, PRs 0, issues 0, stars 0, repos 4"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 47%, CSS 31%, Java 15%, HTML 7%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits 10, PRs 0, issues 0, stars 0, repos 5"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Java 39%, JavaScript 34%, CSS 23%, HTML 5%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="12 contributions, longest streak 2 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="15 contributions, longest streak 2 days"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
@@ -21,6 +21,7 @@
 <p align="center">
 <a href="https://github.com/pradeepk-codebase/result-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img src="profile/cards/project-0-light.svg" width="49%" alt="result-manager: Manage student marks with totals, averages and grades."></picture></a>
 <a href="https://github.com/pradeepk-codebase/skycast-weather-app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="skycast-weather-app: Live weather and a 5-day forecast for any city."></picture></a>
+<a href="https://github.com/pradeepk-codebase/restaurant-management-system"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="restaurant-management: Manage customers, menu, orders and table bookings."></picture></a>
 </p>
 <p align="center">
 <a href="https://github.com/pradeepk-codebase"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
