@@ -14,7 +14,7 @@
  "stack": ["Java","Spring Boot","Spring Data JPA","Hibernate","React","JavaScript","HTML","CSS","Tailwind CSS","MySQL","Maven","Git","GitHub","Postman","Vite"],
  "projects": [
   {"name":"result-manager","url":"https://github.com/pradeepk-codebase/result-manager","description":"Manage student marks with totals, averages and grades.","language":"Java","tags":["Spring Boot","React","MySQL"]},
-  {"name":"skycast-weather-app","url":"https://github.com/pradeepk-codebase/skycast-weather-app","description":"Live weather and a 5-day forecast for any city.","language":"JavaScript","tags":["HTML","CSS","API"]}
+  {"name":"skycast-weather-app","url":"https://github.com/pradeepk-codebase/skycast-weather-app","description":"Live weather and a 5-day forecast for any city.","language":"JavaScript","tags":["HTML","CSS","API"]},  {"name":"restaurant-management","url":"https://github.com/pradeepk-codebase/restaurant-management-system","description":"Manage customers, menu, orders and table bookings.","language":"Java","tags":["Spring Boot","React","MySQL"]}
  ],
  "links": {"Instagram":"","GitHub":"https://github.com/pradeepk-codebase","LinkedIn":"https://linkedin.com/in/pradeep-k-1b99002a2","Email":"mailto:pradeepk.workspace@gmail.com"},
  "colours": {
